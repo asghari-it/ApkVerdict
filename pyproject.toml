@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apkverdict"
+version = "1.0.0"
+description = "Should you install this APK? Local static-analysis verdict and danger story in English and Persian. Your file never leaves your computer."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Amirali Asghari" }]
+requires-python = ">=3.11"
+keywords = ["android", "apk", "security", "static-analysis", "malware", "persian"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Environment :: Web Environment",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+dependencies = []
+
+[project.scripts]
+apkverdict = "apkverdict.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/asghari-it/ApkVerdict"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+apkverdict = ["web/*.html", "web/*.css", "web/*.js", "web/fonts/*.woff2"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <rect width="1200" height="360" fill="#0B0E11"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#FFB224"/>
+  <g transform="translate(72,84)">
+    <path d="M48 6 84 20v42c0 42-16 66-36 78C28 128 12 104 12 62V20Z" fill="none" stroke="#FFB224" stroke-width="5"/>
+    <path d="m32 72 12 12 22-26" fill="none" stroke="#FFB224" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="220" y="150" font-family="Inter,system-ui,sans-serif" font-size="72" font-weight="800" fill="#E8EDF1">Apk<tspan fill="#FFB224">Verdict</tspan></text>
+  <text x="222" y="212" font-family="Inter,system-ui,sans-serif" font-size="30" fill="#9AA7B4">Should you install this APK? Get the verdict —</text>
+  <text x="222" y="254" font-family="Inter,system-ui,sans-serif" font-size="30" fill="#9AA7B4">and the danger story behind it, in English and Persian.</text>
+  <text x="222" y="312" font-family="ui-monospace,monospace" font-size="22" fill="#3ECF8E">local only · no upload · never installed · never run</text>
+</svg>
